@@ -1,0 +1,9 @@
+.user-card {
+  padding: 50px;
+  border: 2px solid rgb(127, 241, 241);
+  width: 100px;
+  margin-right: 10px;
+  position: relative;
+}
+
+

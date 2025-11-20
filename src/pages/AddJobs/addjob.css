@@ -1,0 +1,15 @@
+.add-job {
+  width: 30%;
+  border: 2px blueviolet;
+  border-radius: 10px;
+  margin: 40px auto;
+  padding: 10px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.input {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
